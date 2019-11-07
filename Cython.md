@@ -19,7 +19,8 @@ Setup tools
 -----------
 
 Goto settings -> tools -> external tools
-Create a new tool
+
+Select create a new tool
 ```
 Name: cython
 Description: Compile all cython files
