@@ -10,6 +10,7 @@ chmod -R g+rw $repodir
 chmod g+s `find $repodir -type d`
 ```
 
+```
 gitk --all 
 git stash list
 git stash show <stash_hash>
@@ -19,36 +20,42 @@ git stash save “foo”
 git stash apply stash^{/foo}
 git stash pop
 git stash drop
-
+```
 
 Merging branches
 ==============
-
+```
 git checkout master
 git merge dev
 git push
 git checkout dev
 
 git fetch
+```
 
 Merge one file
 ===========
+```
 git checkout A
 git checkout --patch B foo.txt
 (Note if foo.txt does not exist do not use --patch)
 or
 git merge-file file1 original file2
+```
 
 Diff committed but not pushed files
 ==========================
-
+```
 git difftool --staged
+```
 
 View history
 =========
 
+```
 git log --patch -2  # is the number of commits to view
 git log --stat -2
+```
 
 
 http://sethrobertson.github.io/GitFixUm/fixup.html
