@@ -1,18 +1,32 @@
-# setup.py
+# Setup.py
+
+This is a basic setup.py file for making a package pip installable
 ```python
 from setuptools import setup
 
 setup(
-    name="RMAP Utilities",
-    version="3.2.0",
-    description="RMAP tools to build and parse RMAP packets",
+    name="PackageName",
+    version="1.2.3a1",
+    description="What is the package",
     author="Greg Flynn",
-    author_email="greg.flynn@lakenheathelectronics.com",
-    packages=['RMAP_Utilities',
-              ],
-    install_requires=[
-    ]
+    author_email="gregf36665@gmail.com",
+    packages=['Directory']
 )
 ```
 
-# requirements.txt
+## Specify git repos as a requirement
+```python
+setup(
+    ...
+    install_requires = ['LogHandlerUtilities @ git+ssh://git@github.com/Lakenheath/LogHandlerUtilities.git@2.0.1']
+)
+```
+Note this uses ssh. See [SSH](https://github.com/Gregf36665/sys_setup/wiki/SSH) for tips and tricks to make life easier
+
+
+# todo add optional build methods
+look into python setup.py build 
+python setup.py install
+ 
+# Requirements.txt
+todo
