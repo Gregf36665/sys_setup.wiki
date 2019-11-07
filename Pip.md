@@ -14,7 +14,7 @@ setup(
 )
 ```
 
-## Specify git repos as a requirement
+## Specify git repos as a requirement (And call out version)
 ```python
 setup(
     ...
