@@ -36,7 +36,25 @@ setup(
 If a script is selected then it can be run from the command line or treated as a package
 
 
-# todo add optional build methods
+## Optional build methods
+If there are packages that only want to be installed in the case of certain images being used then use the following:
+```python
+# mypackage/setup.py
+extras = {
+   'with_simplejson': ['simplejson>=3.5.3']
+}
+setup(
+    ...
+    extras_require=extras,
+    ...)
+```
+To install the 2 different modes
+```bash
+pip install mypackage
+pip install mypackage[with_simplejson]
+```
+
+
 look into python setup.py build 
 python setup.py install
  
