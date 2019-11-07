@@ -23,6 +23,18 @@ setup(
 ```
 Note this uses ssh. See [SSH](https://github.com/Gregf36665/sys_setup/wiki/SSH) for tips and tricks to make life easier
 
+## script vs package
+In a setup.py file both packages and scripts can be specified
+
+```python
+setup(
+    packages=['foo', 'bar'],
+    scripts=['spam.py']
+)
+```
+
+If a script is selected then it can be run from the command line or treated as a package
+
 
 # todo add optional build methods
 look into python setup.py build 
