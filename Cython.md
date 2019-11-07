@@ -20,11 +20,13 @@ Setup tools
 
 Goto settings -> tools -> external tools
 Create a new tool
+```
 Name: cython
 Description: Compile all cython files
 Group: External Tools (default)
 Program: $PyInterpreterDirectory$\python.exe
 Arguments: $FileDir$\setup.py build_ext --inplace --compiler=msvc
+```
 
 Working directory: $FileDir$
 
