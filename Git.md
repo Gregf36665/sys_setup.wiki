@@ -57,5 +57,7 @@ git log --patch -2  # is the number of commits to view
 git log --stat -2
 ```
 
-
-http://sethrobertson.github.io/GitFixUm/fixup.html
+Additional resources
+======================
+- http://sethrobertson.github.io/GitFixUm/fixup.html
+- https://git-scm.com/book/en/v2
