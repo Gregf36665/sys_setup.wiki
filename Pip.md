@@ -54,7 +54,50 @@ pip install mypackage
 pip install mypackage[with_simplejson]
 ```
 
+## Add non python files
+Assume the following file structure
+```
+/food
+    - setup.py
+    - MANIFEST.in
+    - spam
+        - eggs.dat
+        - ham.sql
+        - meat
+            - beef.txt
+            - chicken.txt
+    - foo
+        - bar.py
+        - __init__.py
+```
 
+setup.py should contain the following info:
+```python
+from setuptools import setup
+
+setup(
+    name="Food",
+    author="Greg",
+    author_email="gregf36665@gmail.com",
+    description="Breakfast module",
+    version="1.0.0",
+    install_requires = ["Plate", "Fork>=2.3.1"],
+    packages=["spam", "spam.meat", "foo"],
+    include_package_data=True
+```
+
+MANIFEST.in should contain the following
+```
+include spam/eggs.dat
+include spam/ham.sql
+include spam/meat/*.txt
+```
+
+Note that MANIFEST.in and setup.py are at the same level.
+See [the documentation](https://setuptools.readthedocs.io/en/latest/setuptools.html#including-data-fileshttps://setuptools.readthedocs.io/en/latest/setuptools.html#including-data-files) for more info
+
+
+## Future parts
 look into python setup.py build 
 python setup.py install
  
