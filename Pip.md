@@ -18,7 +18,7 @@ setup(
 ```python
 setup(
     ...
-    install_requires = ['LogHandlerUtilities @ git+ssh://git@github.com/Lakenheath/LogHandlerUtilities.git@2.0.1']
+    install_requires = ['LogHandlerUtilities @ git+ssh://git@github.com/gregf36665/SomeRepo.git@1.2.3']
 )
 ```
 Note this uses ssh. See [SSH](https://github.com/Gregf36665/sys_setup/wiki/SSH) for tips and tricks to make life easier
