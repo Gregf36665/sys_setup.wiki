@@ -18,7 +18,10 @@ setup(
 ```python
 setup(
     ...
-    install_requires = ['LogHandlerUtilities @ git+ssh://git@github.com/gregf36665/SomeRepo.git@1.2.3']
+    install_requires = ['SomeRepo @ git+ssh://git@github.com/gregf36665/SomeRepo.git@1.2.3',
+                        'AnotherRepo @ git+ssh://Server:port/home/gregf/anotherRepo.git@4.5.6' 
+                        # Note the port is required on redhat
+                        ]
 )
 ```
 Note this uses ssh. See [SSH](https://github.com/Gregf36665/sys_setup/wiki/SSH) for tips and tricks to make life easier
