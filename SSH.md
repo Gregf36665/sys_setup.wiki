@@ -35,5 +35,5 @@ The most common ones to use would be the key and username
 Host hostname
     IdentityFile ~/.ssh/id_rsa
     Port 22
-    HostName username
+    User username
 ```
