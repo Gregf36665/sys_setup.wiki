@@ -19,8 +19,8 @@ setup(
 setup(
     ...
     install_requires = ['SomeRepo @ git+ssh://git@github.com/gregf36665/SomeRepo.git@1.2.3',
-                        'AnotherRepo @ git+ssh://Server:port/home/gregf/anotherRepo.git@4.5.6' 
-                        # Note the port is required on redhat
+                        'AnotherRepo @ git+ssh://Server:port/home/gregf/anotherRepo.git@4.5.6',
+                        'ThirdRepo @ git+ssh://server/home/path/thirdRepo.git@7.8.9' 
                         ]
 )
 ```
