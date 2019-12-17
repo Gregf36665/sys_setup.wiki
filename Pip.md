@@ -51,6 +51,8 @@ setup(
     extras_require=extras,
     ...)
 ```
+Be careful with the spelling of ```extras_require```. Pip and setuptools will not report any issue if the wrong word is plural.
+
 To install the 2 different modes
 ```bash
 pip install mypackage
