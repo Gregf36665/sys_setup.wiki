@@ -47,6 +47,7 @@ extras = {
    'with_simplejson': ['simplejson>=3.5.3']
 }
 setup(
+    name="myPackage"
     ...
     extras_require=extras,
     ...)
@@ -57,8 +58,21 @@ To install the 2 different modes
 ```bash
 pip install mypackage
 pip install mypackage[with_simplejson]
+pip install git+ssh://github.com/gregf36665/myPackage@1.2.3#egg=myPackage[with_simplejson]
 ```
 
+To have a package that requires an extra use the following:
+```
+# This isn't working yet
+setup(
+    ...
+    install_requires=[
+        'myPackage @ git+ssh://github.com/gregf36665/myPackage@1.2.3#egg=myPackage[with_simplejson]',
+        ]
+    ...
+)
+```
+Note that the egg name comes from the ```name``` line in ```setup(...)```
 ## Add non python files
 Assume the following file structure
 ```
