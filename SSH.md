@@ -1,3 +1,8 @@
+# SSH keygen
+```bash
+ssh-keygen -t rsa -b 4096 -C "gregf36665@gmail.com"
+```
+
 # SSH agent autostart
 This script should be added to a .bashrc or .bash_profile to automatically add ssh keys to the ssh agent.
 This means that any passwords only need to be typed in on the first launch of a bash session.
