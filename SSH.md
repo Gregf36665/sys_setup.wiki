@@ -31,7 +31,13 @@ else
 	echo `ssh-add -l`
 fi
 ```
+## Delete a key
 
+If it is desired to remove a key from the ssh-agent use the following command:
+```bash
+ssh-add -D
+```
+Note that this will remove **ALL** keys
 # SSH connection config file
 The config file allows for unique settings to be specified for specific hosts.
 Note many more [features](https://www.ssh.com/ssh/config/) can be specified.
