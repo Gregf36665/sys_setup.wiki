@@ -55,6 +55,7 @@ View history
 ```
 git log --patch -2  # is the number of commits to view
 git log --stat -2
+git rev-parse --short HEAD
 ```
 
 Additional resources
