@@ -58,6 +58,14 @@ git log --stat -2
 git rev-parse --short HEAD
 ```
 
+
+## Submodule tips and tricks
+### Revert submodule to pushed version
+```
+git submodule update --init
+```
+
+
 Additional resources
 ======================
 - http://sethrobertson.github.io/GitFixUm/fixup.html
