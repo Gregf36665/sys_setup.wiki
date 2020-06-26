@@ -64,8 +64,9 @@ Submodule tips and tricks
 Revert submodule to pushed version
 --------
 ```
-git submodule update --init
+git submodule update
 ```
+Sometimes you may need the ```-init``` flag
 
 
 Additional resources
