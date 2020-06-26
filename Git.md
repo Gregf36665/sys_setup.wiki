@@ -59,8 +59,10 @@ git rev-parse --short HEAD
 ```
 
 
-## Submodule tips and tricks
-### Revert submodule to pushed version
+Submodule tips and tricks
+====================
+Revert submodule to pushed version
+--------
 ```
 git submodule update --init
 ```
