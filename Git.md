@@ -33,6 +33,12 @@ git checkout dev
 git fetch
 ```
 
+Get short hash
+============
+```
+git rev-parse --short HEAD
+```
+
 Merge one file
 ===========
 ```
@@ -67,6 +73,7 @@ Revert submodule to pushed version
 git submodule update
 ```
 Sometimes you may need the ```-init``` flag
+
 
 
 Additional resources
