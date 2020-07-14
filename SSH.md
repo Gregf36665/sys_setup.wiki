@@ -9,6 +9,7 @@ This means that any passwords only need to be typed in on the first launch of a 
 
 ```bash
 env=~/.ssh/agent.env
+keyName='gregf_id_rsa'
 
 agent_load_env () { test -f "$env" && . "$env" >| /dev/null ; }
 
