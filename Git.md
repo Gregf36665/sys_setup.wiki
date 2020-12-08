@@ -75,6 +75,20 @@ git submodule update
 Sometimes you may need the ```-init``` flag
 
 
+Damage control
+--------------
+Push only some commits?
+```
+git push origin local_ref:remote_branch
+```
+Local_ref could be any of the following:
+```
+master~3
+master~~~
+a specific hash
+Or even more
+```
+
 
 Additional resources
 ======================
