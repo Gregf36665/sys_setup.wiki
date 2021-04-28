@@ -74,6 +74,17 @@ git submodule update
 ```
 Sometimes you may need the ```-init``` flag
 
+See what's going on:
+```
+git submodule status
+```
+| symbol | meaning |
+|--------|---------|
+| ```+``` | Not initialized (run ```git submodule init```)|
+| ```-``` | Local changes not committed |
+| ```U``` | Conflicts in the submodule |
+| ``` ```| No confilcts |
+
 
 Damage control
 --------------
