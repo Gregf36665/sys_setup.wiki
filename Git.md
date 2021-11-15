@@ -100,6 +100,13 @@ a specific hash
 Or even more
 ```
 
+Git LFS
+-------
+
+```
+git lfs migrate info
+```
+
 
 Additional resources
 ======================
