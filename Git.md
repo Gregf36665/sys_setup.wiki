@@ -103,7 +103,7 @@ Or even more
 Bundle
 ------
 ```
-$ git bundle create "test" master
+git bundle create "test" master
 ```
 
 Git LFS
