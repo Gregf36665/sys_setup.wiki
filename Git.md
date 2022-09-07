@@ -113,7 +113,20 @@ Git LFS
 git lfs migrate info
 ```
 
-
+Git branch handling
+--------------------
+get all of the branch names pulled down
+```
+git branch -r
+```
+get updates for all of the remote branches
+```
+git fetch --all
+```
+Push to a branch that does not exist on the remote
+```
+git push -u origin HEAD
+```
 Additional resources
 ======================
 - http://sethrobertson.github.io/GitFixUm/fixup.html
