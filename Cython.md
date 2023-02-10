@@ -29,4 +29,7 @@ Arguments: $FileDir$\setup.py build_ext --inplace --compiler=msvc
 Working directory: $FileDir$
 ```
 
+### Pycharm >=2023
+
+In Pycharm 2023 you can use ```Run setup.py Task...``` and select ```build_ext```. You should add ```--inplace``` as a command line argument.
 
