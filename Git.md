@@ -99,6 +99,14 @@ git submodule status
 | ```U``` | Conflicts in the submodule |
 | ``` ```| No confilcts |
 
+Always use ssh instead of https
+
+```
+vi ~/.gitconfig
+
+[url "ssh://git@github.com/"]
+    insteadOf = https://github.com/
+```
 
 Damage control
 --------------
@@ -126,6 +134,7 @@ Git LFS
 ```
 git lfs migrate info
 ```
+
 
 Additional resources
 ======================
